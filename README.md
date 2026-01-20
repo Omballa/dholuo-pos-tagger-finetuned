@@ -189,9 +189,6 @@ Masakhane has been instrumental in advancing NLP for low-resource African langua
   note   = {Corpus for Kenyan low-resource languages}
 }
 ```
-
-*(Replace with the official citation if available.)*
-
 ---
 
 ### Masakhane
